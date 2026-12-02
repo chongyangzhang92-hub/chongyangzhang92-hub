@@ -1,16 +1,30 @@
 # 重阳 (Chongyang)
 
-Creator of **[Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next)** — a 100% self-developed on-device autonomous mobile AI OS and super companion for **Android 10–17** (`v0.3.0`, Build 1005, 82.3 MB ARM64 · 142.9 MB Universal, 16 KB page-size ready; HarmonyOS & iOS are not supported).
+Independent builder & creator of **[Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next)** — **口袋里的生产力智能体** *(Your pocket productivity agent for Android 10–17)*.
 
-Run apps and games on up to **four private, hardware-accelerated 1080p virtual phones** in the background while your main screen stays free — with the **Universal Any-Game Engine**, **Ultra-Fast Task Engine**, Live Voice co-driving, real AI phone calls, car projection, local Office & Hi-Res audio, 54+ zero-token offline tools, and full BYOK model freedom.
+Four isolated 1080p virtual phones run real apps and any mobile game quietly behind your screen while your main display, keyboard and focus stay 100% yours. Zero cloud-phone rent, zero ads, full model freedom, and 54+ zero-token offline tools.
 
-- **Repository**: [github.com/chongyangzhang92-hub/Sol-Next](https://github.com/chongyangzhang92-hub/Sol-Next)
-- **Interactive Website**: [chongyangzhang92-hub.github.io/Sol-Next](https://chongyangzhang92-hub.github.io/Sol-Next/)
-- **Latest Official Release (`v0.3.0`)**: [GitHub Release v0.3.0](https://github.com/chongyangzhang92-hub/Sol-Next/releases/tag/v0.3.0) · [ARM64 APK (82.3 MB)](https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.0/Sol-Next-v0.3.0-arm64.apk) · [Universal APK (142.9 MB)](https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.0/Sol-Next-v0.3.0-universal.apk) · [国内加速直链 (ARM64)](https://webui.67-230-181-51.sslip.io/assets/sol-updates/https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.0/Sol-Next-v0.3.0-arm64.apk)
-- **Research Paper (Encrypted)**: [paper.html](https://chongyangzhang92-hub.github.io/Sol-Next/paper.html) *(welcome to contact me via [Discussions](https://github.com/chongyangzhang92-hub/Sol-Next/discussions) or `chongyangzhang92@gmail.com` for access)*
+---
 
-### Philosophy & Compute Grants
+### Explore
 
-**Sol Next** is built on **Users First, User Privacy First (`用户至上，用户隐私至上`)** and **Respecting Laws Worldwide**, published under **[Sol Next Source-Available License v1.0](https://github.com/chongyangzhang92-hub/Sol-Next/blob/main/LICENSE)** — personal non-commercial download/use, source reading, and privacy/security auditing are free and welcome; derivative works or commercial redistribution require prior written consent from **重阳 / Chongyang**.
+- **Flagship Repository**: [chongyangzhang92-hub/Sol-Next](https://github.com/chongyangzhang92-hub/Sol-Next)
+- **Interactive Product Website**: [chongyangzhang92-hub.github.io/Sol-Next](https://chongyangzhang92-hub.github.io/Sol-Next/)
+- **Personal Website**: [chongyangzhang92-hub.github.io/Sol-Next/creator.html](https://chongyangzhang92-hub.github.io/Sol-Next/creator.html)
+- **Global Press & Launch Kit**: [chongyangzhang92-hub.github.io/Sol-Next/press.html](https://chongyangzhang92-hub.github.io/Sol-Next/press.html)
+- **Encrypted Research Monograph**: [paper.html](https://chongyangzhang92-hub.github.io/Sol-Next/paper.html)
 
-Dedicated public-welfare compute grants for **underprivileged children under 16, teachers, and students worldwide** can be requested directly at `chongyangzhang92@gmail.com`.
+### Download Sol Next v0.3.0
+
+- **[ARM64 APK · 82.3 MB](https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.0/Sol-Next-v0.3.0-arm64.apk)** *(recommended for modern 64-bit Android phones)*
+- **[Universal APK · 142.9 MB](https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.0/Sol-Next-v0.3.0-universal.apk)**
+- **[China Fast Mirror · ARM64](https://webui.67-230-181-51.sslip.io/assets/sol-updates/https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.0/Sol-Next-v0.3.0-arm64.apk)**
+- **[v0.3.0 Release Notes](https://github.com/chongyangzhang92-hub/Sol-Next/releases/tag/v0.3.0)** *(Android 10–17 only; HarmonyOS and iOS are not supported)*
+
+---
+
+### Principles & Worldwide Compute Grants
+
+Built on **Users First**, **User Privacy First**, and **Respecting Laws Worldwide** under **[Sol Next Source-Available License v1.0](https://github.com/chongyangzhang92-hub/Sol-Next/blob/main/LICENSE)** — personal non-commercial use, official installation, study and privacy/security audits are free; derivative works and commercial use require prior written consent.
+
+Dedicated public-welfare compute grants are reserved for **underprivileged children under 16, teachers, and students worldwide**. Write in any language: [chongyangzhang92@gmail.com](mailto:chongyangzhang92@gmail.com).
