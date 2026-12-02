@@ -11,4 +11,4 @@ Creator of **[Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next)** — 
 
 **Sol Next** is built on **Users First, User Privacy First (`用户至上，用户隐私至上`)** and **Respecting Laws Worldwide**, published under **[Sol Next Source-Available License v1.0](https://github.com/chongyangzhang92-hub/Sol-Next/blob/main/LICENSE)** — personal non-commercial download/use, source reading, and privacy/security auditing are free and welcome; derivative works or commercial redistribution require prior written consent from **重阳 / Chongyang**.
 
-Heartfelt thanks to every user, to **Google** and the Android / Material 3 / Jetpack Compose open-source ecosystem, to the **author of Mika**, and to **everyone who spreads love and kindness**.
+Heartfelt thanks to every user, to **Google** and the Android / Material 3 / Jetpack Compose open-source ecosystem, and to **everyone who spreads love and kindness**.
