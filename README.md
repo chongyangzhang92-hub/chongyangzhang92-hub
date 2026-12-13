@@ -24,18 +24,18 @@ Four isolated 1080p virtual phones run real apps and **any mobile game — inclu
 - **Creator Page**: [chongyangzhang92-hub.github.io/Sol-Next/creator.html](https://chongyangzhang92-hub.github.io/Sol-Next/creator.html)
 - **Encrypted Research Monograph**: [paper.html](https://chongyangzhang92-hub.github.io/Sol-Next/paper.html)
 
-### Download Sol Next v0.3.1
+### Download the latest Sol Next for Android
 
-- **[ARM64 APK · 166.8 MB](https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.1/Sol-Next-v0.3.1-arm64.apk)** *(recommended for modern 64-bit Android phones)*
-- **[Universal APK · 189.8 MB](https://github.com/chongyangzhang92-hub/Sol-Next/releases/download/v0.3.1/Sol-Next-v0.3.1-universal.apk)**
-- **[China Fast Mirror · ARM64](https://webui.67-230-181-51.sslip.io/assets/sol-public/v0.3.1/Sol-Next-v0.3.1-arm64.apk)**
-- **[v0.3.1 Release Notes](https://github.com/chongyangzhang92-hub/Sol-Next/releases/tag/v0.3.1)** *(Android 10–17 only; HarmonyOS and iOS are not supported)*
+- **[ARM64 APK](https://dl.solnext.app/Sol-Next-latest-arm64.apk)** for most modern 64-bit Android phones
+- **[Universal APK](https://dl.solnext.app/Sol-Next-latest-universal.apk)** for ARM64 and x86_64
+- **[GitHub downloads and release notes](https://github.com/chongyangzhang92-hub/Sol-Next/releases/latest)** · [SHA-256 checksums](https://dl.solnext.app/SHA256SUMS.txt)
+- **[Update guide](https://solnext.app/)** · Existing users can install the matching official update over their current app. Keep the original app and its data if Android reports a conflict.
 - **🤝 Contributors & PRs Welcome**: Pick up a [`good first issue`](https://github.com/chongyangzhang92-hub/Sol-Next/labels/good%20first%20issue) or [`help wanted`](https://github.com/chongyangzhang92-hub/Sol-Next/labels/help%20wanted) issue — OEM Android fixes, mobile game profiles (`AskTao / 《问道》` & more), 36-language localization & docs PRs warmly welcomed!
 
 ---
 
 ### Principles & Worldwide Compute Grants
 
-Built on **Users First**, **User Privacy First**, and **Respecting Laws Worldwide** under **[Sol Next Source-Available License v1.0](https://github.com/chongyangzhang92-hub/Sol-Next/blob/main/LICENSE)** — personal non-commercial use, official installation, study and privacy/security audits are free; derivative works and commercial use require prior written consent.
+Sol Next is built on **Users First**, **User Privacy First**, and **Respecting Laws Worldwide**. The current Android release uses the [Apache License 2.0](https://github.com/chongyangzhang92-hub/Sol-Next/blob/main/LICENSE).
 
 Dedicated public-welfare compute grants are reserved for **underprivileged children under 16, teachers, and students worldwide**. Write in any language: [chongyangzhang92@gmail.com](mailto:chongyangzhang92@gmail.com).
