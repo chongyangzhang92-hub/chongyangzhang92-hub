@@ -17,3 +17,10 @@
 - [Watch all real-phone demos · 全部真机演示](https://solnext.app/demo.html)
 - [Launch announcement & community · 社区讨论](https://github.com/chongyangzhang92-hub/codex-go/discussions/19)
 - [SHA-256 checksums](https://dl.solnext.app/SHA256SUMS.txt)
+
+## Contact · 联系方式
+
+- **Email / 国际邮箱**: [chongyangzhang92@gmail.com](mailto:chongyangzhang92@gmail.com)
+- **X (Twitter)**: [@sqr5u4](https://x.com/sqr5u4) · [Official X User Group / X 官方交流群](https://x.com/i/chat/group_join/g2134654169860718706/D3pmacEv3l)
+- **RedNote / 小红书**: `871348474` · [WeChat QR / 微信二维码](https://solnext.app/assets/author-wechat-qr.jpg)
+- **Global Community**: [GitHub Discussions](https://github.com/chongyangzhang92-hub/codex-go/discussions) · [Contact & Press](https://solnext.app/creator.html)
