@@ -6,7 +6,7 @@
 
 **为普惠大众打造：无需 ChatGPT 官方登录，接入任意模型（实测 DeepSeek V4.1 Flash 1214 即可流畅驱动）即可在手机上直享 Skydive 级悬浮虚拟屏与实时语音操控**，内置免费体验额度，零门槛开箱即用。
 
-[**Download for Android · 下载 (Build 1086)**](https://dl.solnext.app/fast/)　[Repository · 仓库](https://github.com/chongyangzhang92-hub/codex-go)　[Release notes · 更新说明](https://github.com/chongyangzhang92-hub/codex-go/releases/latest)　[Website · 官网](https://solnext.app/)
+[**Download for Android · 下载 (Build 1093)**](https://dl.solnext.app/fast/)　[Repository · 仓库](https://github.com/chongyangzhang92-hub/codex-go)　[Release notes · 更新说明](https://github.com/chongyangzhang92-hub/codex-go/releases/latest)　[Website · 官网](https://solnext.app/)
 
 > Android 10–17 · ARM64 · iOS & HarmonyOS supported (virtual-screen tasks are Android-only / iOS 和鸿蒙版本暂不支持虚拟屏任务). Independent open-source project; unaffiliated with OpenAI.
 
